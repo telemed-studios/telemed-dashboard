@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+.env
+*.local
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local-only tools (account creation). Never publish.
+scripts/
